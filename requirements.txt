@@ -1,0 +1,11 @@
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.10.3
+scikit-learn==1.7.0
+tensorflow==2.19.0
+streamlit==1.46.1
+Pillow==11.2.1
+requests==2.32.4
+tqdm==4.67.1
+h5py==3.14.0
+protobuf==5.29.5
